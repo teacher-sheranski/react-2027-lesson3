@@ -1,0 +1,18 @@
+.Navbar {
+    a {
+        text-decoration: none;
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    li {
+        list-style-type: none;
+    }
+}
+
+.active {
+    color: red;
+}
