@@ -10,7 +10,7 @@ export default function Product() {
     useEffect(() => {
         const controller = new AbortController();
 
-        axios.get(`https://dummyjson.com/products/${id}`, { signal: controller.signal })
+        axios.get(`https://adi-teacher-api.onrender.com/products/${id}`, { signal: controller.signal })
             .then(({ data }) => setProduct(data))
             .catch((err) => {
                 if (err.name !== 'AbortError') setError(err.message);
@@ -24,10 +24,12 @@ export default function Product() {
     // }
 
     return (
-        <div>
+        <div dir='rtl'>
+            <title>{product?.title}</title>
             <h1>Product {id}</h1>
             <p>{product?.title}</p>
             <p>{product?.description}</p>
+            <img src={product?.image} alt="" />
             {/* <pre>{JSON.stringify(product)}</pre> */}
         </div>
     )

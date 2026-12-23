@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router';
+import Button from '@mui/material/Button';
 
 export default function Login() {
     const nav = useNavigate();
@@ -19,14 +20,15 @@ export default function Login() {
         }
     };
 
-
     return (
         <form action={actionSubmit}>
+            <title>login page</title>
             <h1>Login</h1>
             <input type="text" name='username' />
 
             {/* אוטומטית מפעיל את האקשן/פונקציית סבמיט */}
-            <button>ok</button>
+            {/* <button>ok</button> */}
+            <Button type='submit' variant="outlined">OK</Button>
         </form>
     )
 }

@@ -6,7 +6,7 @@ export default function ListOutlet() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    axios.get(`https://dummyjson.com/products`)
+    axios.get(`https://adi-teacher-api.onrender.com/products`)
       .then(({ data }) => setProducts(data.products))
       .catch(err => alert(err.message));
 
@@ -17,7 +17,7 @@ export default function ListOutlet() {
 
 
   return (<div>
-    <ul style={{ display: 'flex' }}>
+    <ul style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center' }}>
       {products && products.map(p => <li key={p.id} style={{ listStyleType: 'none', margin: 4 }}>
         {/* to - מקבל מחרוזת */}
         <NavLink to={`${p.id}`}>{p.id}</NavLink>

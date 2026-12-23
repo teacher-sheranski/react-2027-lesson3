@@ -6,7 +6,7 @@ export default function List() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    axios.get(`https://dummyjson.com/products`)
+    axios.get(`https://adi-teacher-api.onrender.com/products`)
       .then(({ data }) => setProducts(data.products))
       .catch(err => alert(err.message));
 

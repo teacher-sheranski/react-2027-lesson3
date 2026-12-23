@@ -17,7 +17,7 @@ export default function Navbar() {
         <li><NavLink to="" end>Home</NavLink></li>
         <li><NavLink to="about">About</NavLink></li>
         <li><NavLink to="products">Products</NavLink></li>
-        <li><NavLink to="special-products">special products</NavLink></li>
+        <li><NavLink to="special-products">Special Products</NavLink></li>
         <li><NavLink to="order">Orders</NavLink></li>
         <li><NavLink to="login">Login</NavLink></li>
         <li><NavLink to="other">other</NavLink></li>
